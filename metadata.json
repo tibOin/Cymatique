@@ -1,0 +1,6 @@
+{
+  "name": "Cymatique",
+  "description": "Simulateur interactif de figures de Chladni en 3D accéléré par GPU avec contrôle de fréquence, textures de sable personnalisables et matérialisation volumétrique de l'onde sonore.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
